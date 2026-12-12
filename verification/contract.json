@@ -1,0 +1,8 @@
+{
+  "scope": "启动 CBMC 并解析 KPM 风格的英文属性输出。要求结束码 10、cover 断言全部到达、普通属性全部通过。测试使用 KPM 的真实正常与变异日志片段，不运行 C 代码。",
+  "domain": "0 至 3 个覆盖点与预期数、普通断言失败和超时组合。不支持一般 JSON 输出或多轮合并。",
+  "mutant": [
+    "    return reached == required && checked > 0;",
+    "    return reached >= required && checked > 0;"
+  ]
+}

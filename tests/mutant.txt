@@ -1,0 +1,15 @@
+[harness.overflow.1] line 16 arithmetic overflow on signed + in p + n: SUCCESS
+[harness.overflow.2] line 16 arithmetic overflow on unsigned + in (unsigned long int)25 + (size_t)(p + n): SUCCESS
+[harness.overflow.3] line 17 arithmetic overflow on unsigned - in (unsigned long int)4194304 - total: SUCCESS
+[harness.assertion.1] line 19 cover: body: FAILURE
+[harness.assertion.2] line 20 cover: short path: FAILURE
+[harness.assertion.3] line 21 cover: long path: FAILURE
+[harness.assertion.4] line 22 cover: short payload: FAILURE
+[harness.assertion.5] line 23 cover: long payload: FAILURE
+[harness.assertion.6] line 24 cover: above budget: FAILURE
+[harness.assertion.7] line 25 cover: one byte short: FAILURE
+[harness.assertion.8] line 26 cover: exact fit: FAILURE
+[harness.overflow.4] line 26 arithmetic overflow on unsigned - in (unsigned long int)4194304 - expected: SUCCESS
+[harness.assertion.9] line 27 cover: maximum lengths: FAILURE
+[harness.assertion.10] line 28 R1: exact allocation: FAILURE
+VERIFICATION FAILED
